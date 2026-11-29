@@ -1,0 +1,10 @@
+spacy==3.8.7
+langdetect
+google-api-python-client
+sentence-transformers
+hdbscan
+torch
+transformers
+matplotlib
+numpy
+ipywidgets
